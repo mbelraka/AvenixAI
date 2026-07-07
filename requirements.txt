@@ -1,0 +1,8 @@
+# AvenixAI - Kaggle Submission
+# Agents for Good - Vibecoding Capstone 2026
+
+# Core Dependencies
+# python>=3.9
+
+# No external APIs needed - this is a self-contained demo
+# All logic is implemented in pure Python

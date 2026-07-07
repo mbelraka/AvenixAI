@@ -1,0 +1,11 @@
+PATIENT: 45-year-old female
+CHIEF COMPLAINT: Persistent cough, weight loss, fatigue for 3 months
+VITALS: BP 130/85, HR 88, Temp 37.2°C
+LAB RESULTS:
+- WBC: 12.5 x 10^9/L (elevated)
+- Hemoglobin: 10.2 g/dL (low)
+- Platelets: 450 x 10^9/L
+- CRP: 45 mg/L (elevated)
+IMAGING: Chest X-ray shows right upper lobe opacity with irregular margins.
+FAMILY HISTORY: Mother - breast cancer (age 52)
+SMOKING: 20 pack-years
